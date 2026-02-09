@@ -1,0 +1,5 @@
+dependencies:
+  espressif/esp_lvgl_port:
+    version: 2.7.*
+  espressif/esp_lcd_ili9341:
+    version: 2.0.*
